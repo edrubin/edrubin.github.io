@@ -79,13 +79,13 @@ knitr::include_graphics(c(
 
 ## Upcoming session
 
-### **Climate ** 2026/10/09
+### **Climate adaptation** 2026/11/13
 
-<b>Friday, 09 October 2026</b>, 11AM-12PM <b>Pacific</b> (2PM–3PM <b>Eastern</b>), followed by happy half-hour
+<b>Friday, 13 November 2026</b>, 11AM-12PM <b>Pacific</b> (2PM–3PM <b>Eastern</b>), followed by happy half-hour
 
 <p>
-  <!--[Register for **Zoom link here**](https://uoregon.zoom.us/meeting/register/-K1crHjKQ6m3vtQ0EkEp_A).
-  <br>-->
+  [Register for **Zoom link here**](https://nus-sg.zoom.us/meeting/register/ak6pgSGoQ2SqmoWTo-PtkQ).
+  <br>
   [Join the mailing list or submit a talk](https://docs.google.com/forms/d/e/1FAIpQLSdgzM-ELbZltycbJHmtZi3pG_gl0k6_8Q2ndOUOxh6dX13xsQ/viewform).
 </p>
 
@@ -95,22 +95,22 @@ knitr::include_graphics(c(
 11:00AM PT<br>(2:00PM ET)
 :::
 ::: {.g-col-7 .g-col-md-8}
-<i>Screening with equilibrium effects: Evidence from forest carbon offsets</i>
-<br><b>En Qi Teo</b> (Toulouse School of Economics)
+<i>Crop insurance subsidies: Enrollment, yield, and policy design in the U.S. Midwest</i>
+<br><b>Homa Taheri</b> (Indiana)
 :::
 ::: {.g-col-3 .g-col-md-2}
 11:20AM PT<br>(2:20PM ET)
 :::
 ::: {.g-col-7 .g-col-md-8}
-<i>Demand-side spillovers of environmental policy: The case of California tree nuts</i>
-<br><b>Victor Simoes Dornelas</b> (Cornell)
+<i>Electricity prices and the demand for cooling: Evidence from India</i>
+<br><b>Maitri Punjabi</b> (Michigan State)
 :::
 ::: {.g-col-3 .g-col-md-2}
 11:40AM PT<br>(2:40PM ET)
 :::
 ::: {.g-col-7 .g-col-md-8}
-<i>The hidden cost of emergency mobilization: Enforcement vacuums and emissions misreporting during China's COVID-19 lockdown</i>
-<br><b>Leo Zhang</b> (Colorado)
+<i>River Floods and the misallocation of flood defense in an interconnected EU</i>
+<br><b>Jiri Havel</b> (Rochester)
 :::
 ::: {.g-col-3 .g-col-md-2}
 12:00PM PT<br>(3:00PM ET)
@@ -129,7 +129,18 @@ knitr::include_graphics(c(
 
 ::: {.panel-tabset}
 
-### **Climate ** 2026/05/08
+### **Environment** 2026/10/09
+
+<i>Screening with equilibrium effects: Evidence from forest carbon offsets</i>
+<br><b>En Qi Teo</b> (Toulouse School of Economics)
+<i>Demand-side spillovers of environmental policy: The case of California tree nuts</i>
+<br><b>Victor Simoes Dornelas</b> (Cornell)
+<i>The hidden cost of emergency mobilization: Enforcement vacuums and emissions misreporting during China's COVID-19 lockdown</i>
+<br><b>Leo Zhang</b> (Colorado)
+<i>Happy half-hour</i>
+
+
+### **Climate** 2026/05/08
 
 <i>Barriers within borders: Climate change, market barriers, and structural transformation</i>
 <br><b>Rimjhim Saxena</b> (Geneva)
