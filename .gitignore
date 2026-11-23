@@ -2,6 +2,7 @@
 *_cache
 *SavedFiles/
 *DS_Store
+.secret
 
 # Data for blogs
 blog/posts/blog-20170806/data*
