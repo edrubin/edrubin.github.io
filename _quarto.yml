@@ -5,6 +5,7 @@ project:
 website:
   title: "Ed Rubin"
   favicon: images/yellow-duck-512.png
+  google-analytics: "G-3S218GLWDY"
   navbar:
     left:
       - href: index.qmd
@@ -38,4 +39,3 @@ format:
     theme: cosmo
     css: styles.css
     toc: false
-
