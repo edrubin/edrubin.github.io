@@ -79,12 +79,12 @@ knitr::include_graphics(c(
 
 ## Upcoming session
 
-### **Climate adaptation** 2026/11/13
+### **Ag and land use** 2026/12/11
 
-<b>Friday, 13 November 2026</b>, 11AM-12PM <b>Pacific</b> (2PM–3PM <b>Eastern</b>), followed by happy half-hour
+<b>Friday, 11 December 2026</b>, 11AM-12PM <b>Pacific</b> (2PM–3PM <b>Eastern</b>), followed by happy half-hour
 
 <p>
-  [Register for **Zoom link here**](https://nus-sg.zoom.us/meeting/register/ak6pgSGoQ2SqmoWTo-PtkQ).
+  [Register for **Zoom link here**](https://uoregon.zoom.us/meeting/register/8uGCwQZvRmGrVVwwu7YZqA).
   <br>
   [Join the mailing list or submit a talk](https://docs.google.com/forms/d/e/1FAIpQLSdgzM-ELbZltycbJHmtZi3pG_gl0k6_8Q2ndOUOxh6dX13xsQ/viewform).
 </p>
@@ -95,22 +95,22 @@ knitr::include_graphics(c(
 11:00AM PT<br>(2:00PM ET)
 :::
 ::: {.g-col-7 .g-col-md-8}
-<i>Crop insurance subsidies: Enrollment, yield, and policy design in the U.S. Midwest</i>
-<br><b>Homa Taheri</b> (Indiana)
+<i>Enduring effects of large-scale reforestation policy on forest structure and wildfire: Evidence from the Civilian Conservation Corps (1933–2020)</i>
+<br><b>Aparna Howlader</b> (Chatham)
 :::
 ::: {.g-col-3 .g-col-md-2}
 11:20AM PT<br>(2:20PM ET)
 :::
 ::: {.g-col-7 .g-col-md-8}
-<i>Electricity prices and the demand for cooling: Evidence from India</i>
-<br><b>Maitri Punjabi</b> (Michigan State)
+<i>Landscape complexity and farmland values in the US</i>
+<br><b>Soumi Chandra</b> (New Mexico Institute of Mining and Technology)
 :::
 ::: {.g-col-3 .g-col-md-2}
 11:40AM PT<br>(2:40PM ET)
 :::
 ::: {.g-col-7 .g-col-md-8}
-<i>River Floods and the misallocation of flood defense in an interconnected EU</i>
-<br><b>Jiri Havel</b> (Rochester)
+<i>Regenerative agriculture and farmer profitability: Modeling adoption of scalable climate mitigation</i>
+<br><b>Ryan McWay</b> (Minnesota)
 :::
 ::: {.g-col-3 .g-col-md-2}
 12:00PM PT<br>(3:00PM ET)
@@ -129,26 +129,39 @@ knitr::include_graphics(c(
 
 ::: {.panel-tabset}
 
+### **Climate adaptation** 2026/11/13
+
+<i>Crop insurance subsidies: Enrollment, yield, and policy design in the U.S. Midwest</i>
+<br><b>Homa Taheri</b> (Indiana)
+<br><br>
+<i>Electricity prices and the demand for cooling: Evidence from India</i>
+<br><b>Maitri Punjabi</b> (Michigan State)
+<br><br>
+<i>River Floods and the misallocation of flood defense in an interconnected EU</i>
+<br><b>Jiri Havel</b> (Rochester)
+
 ### **Environment** 2026/10/09
 
 <i>Screening with equilibrium effects: Evidence from forest carbon offsets</i>
 <br><b>En Qi Teo</b> (Toulouse School of Economics)
+<br><br>
 <i>Demand-side spillovers of environmental policy: The case of California tree nuts</i>
 <br><b>Victor Simoes Dornelas</b> (Cornell)
+<br><br>
 <i>The hidden cost of emergency mobilization: Enforcement vacuums and emissions misreporting during China's COVID-19 lockdown</i>
 <br><b>Leo Zhang</b> (Colorado)
-<i>Happy half-hour</i>
 
 
 ### **Climate** 2026/05/08
 
 <i>Barriers within borders: Climate change, market barriers, and structural transformation</i>
 <br><b>Rimjhim Saxena</b> (Geneva)
+<br><br>
 <i>Adaptation in motion: Temporary migration under heat stress</i>
 <br><b>Moumita Das</b> (UC Santa Cruz)
+<br><br>
 <i>The dual burden of energy poverty and climate exposure</i>
 <br><b>Yuetong Zhang</b> (UNC)
-<i>Happy half-hour</i>
 
 ### **Ecology** 2026/04/10
 

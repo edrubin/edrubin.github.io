@@ -7,7 +7,7 @@ lightbox: true
 
 :::: {.columns}
 
-::: {.column width="49%"}
+::: {.column width="46%"}
 
 ![](photos/ed-cropped-smaller.png)
 
@@ -17,7 +17,7 @@ lightbox: true
 <!-- Blank -->
 :::
 
-::: {.column width="46%"}
+::: {.column width="49%"}
 
 I'm [Ed Rubin](bio.html), an associate professor in the [Department of Economics](https://economics.uoregon.edu) at the [University of Oregon](https://www.uoregon.edu).
 
@@ -25,7 +25,7 @@ I'm [Ed Rubin](bio.html), an associate professor in the [Department of Economics
 
 I'm an environmental economist who researches how human behavior (individual and policy) affects social equity and the health of the natural world.
 
-As an empiricist, I tackle these issues with a toolbox that draws from econometrics, statistics, and data science.
+I tackle these issues with an empirical toolbox that draws from econometrics, statistics, and data science.
 
 Examples from a few recent projects…
 <br>↳ [*unequal health impacts from glyphosate exposure*](https://www.pnas.org/doi/10.1073/pnas.2413013121)
@@ -44,7 +44,7 @@ Examples from a few recent projects…
 A few other professional items… I
 <br>↳ *started [TWEEDS](https://tweeds.io) with [friends](https://tweeds.io/about/)*,
 <br>↳ *help run [OSWEET](https://edrub.in/osweet.html)*,
-<br>↳ *co-wrote a textbook,*<br>[↳]{style="color: white;"} *[Data Science and Public Policy](https://link.springer.com/book/10.1007/978-3-030-71352-2)*.
+<br>↳ *co-wrote a textbook ([DSPP](https://link.springer.com/book/10.1007/978-3-030-71352-2))*.
 
 Please look around or [contact me](contact.html).
 

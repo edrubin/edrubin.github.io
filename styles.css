@@ -1,8 +1,12 @@
-@import url(https://fonts.googleapis.com/css2?family=Inconsolata:wght@200..900&family=Zilla+Slab:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&display=swap);
-
+@import url('https://fonts.googleapis.com/css2?family=Inconsolata:wdth,wght@50..200,200..900&display=swap');
 /* css styles */
 
 /* Navbar */
+.nav-link {
+  font-size: 16px;
+  font-weight: 500;
+  font-width: 100%;
+}
 .navbar{
   background: #fff;
 }
@@ -14,6 +18,8 @@
 }
 .navbar-nav .nav-link.active {
   color: #663399;
+  font-weight: 400;
+  font-width: 100%;
 }
 .navbar .quarto-navbar-tools .quarto-navigation-tool {
   color: #D8BFD8;
@@ -53,6 +59,7 @@ body {
   font-family: 'Inconsolata';
   font-weight: 400;
   color: #696969;
+  font-width: 92.5%;
 }
 a {
   color: #663399;
@@ -61,16 +68,18 @@ a {
 h1 {
   font-family: 'Inconsolata';
   color: black;
+  font-width: 95%;
 }
 h2 {
   font-family: 'Inconsolata';
   color: black;
+  font-width: 95%;
 }
 h3 {
   font-family: 'Inconsolata';
   color: black;
+  font-width: 90%;
 }
 .dropdown-item {
   font-size: 13px;
 }
-
